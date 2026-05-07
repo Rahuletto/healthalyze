@@ -45,5 +45,8 @@
   "devDependencies": {
     "@types/bun": "^1.2.2",
     "bun-types": "^1.2.2"
+  },
+  "overrides": {
+    "brace-expansion": "^2.1.7"
   }
 }
