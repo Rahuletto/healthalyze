@@ -9,10 +9,10 @@ gast==0.6.0
 google-pasta==0.2.0
 grpcio==1.70.0
 h5py==3.12.1
-idna==3.10
+idna==3.15
 keras==3.8.0
 libclang==18.1.1
-Markdown==3.7
+Markdown==3.8.1
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
 mdurl==0.1.2
@@ -62,11 +62,11 @@ grpcio==1.70.0
 h11==0.16.0
 h5py==3.12.1
 httptools==0.6.4
-idna==3.10
+idna==3.15
 joblib==1.4.2
 keras==3.8.0
 libclang==18.1.1
-Markdown==3.7
+Markdown==3.8.1
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
 mdurl==0.1.2
@@ -79,8 +79,13 @@ packaging==24.2
 protobuf==5.29.3
 pydantic==2.10.6
 pydantic_core==2.27.2
+<<<<<<< HEAD
+Pygments==2.19.1
+python-dotenv==1.2.2
+=======
 Pygments==2.20.0
 python-dotenv==1.0.1
+>>>>>>> origin/main
 PyYAML==6.0.2
 requests==2.33.0
 rich==13.9.4
@@ -128,14 +133,14 @@ exceptiongroup==1.2.2
 executing==2.2.0
 fastapi==0.115.0
 flatbuffers==25.2.10
-fonttools==4.56.0
+fonttools==4.60.2
 gast==0.6.0
 google-pasta==0.2.0
 grpcio==1.70.0
 h11==0.16.0
 h5py==3.12.1
 httptools==0.6.4
-idna==3.10
+idna==3.15
 ipykernel==6.29.5
 ipython==8.32.0
 jedi==0.19.2
@@ -146,7 +151,7 @@ keras==3.8.0
 kiwisolver==1.4.8
 libclang==18.1.1
 llvmlite==0.44.0
-Markdown==3.7
+Markdown==3.8.1
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
 matplotlib==3.10.0
@@ -175,7 +180,7 @@ pydantic_core==2.27.2
 Pygments==2.20.0
 pyparsing==3.2.1
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pytz==2025.1
 PyYAML==6.0.2
 pyzmq==26.2.1
