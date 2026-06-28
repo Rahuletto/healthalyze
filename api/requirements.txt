@@ -22,8 +22,12 @@ numpy==2.0.2
 opt_einsum==3.4.0
 optree==0.14.0
 packaging==24.2
+<<<<<<< HEAD
+protobuf==5.29.6
+=======
 protobuf==5.29.3
 <<<<<<< HEAD
+>>>>>>> origin/main
 Pygments==2.19.1
 requests==2.33.0
 =======
@@ -31,7 +35,7 @@ Pygments==2.20.0
 requests==2.32.3
 >>>>>>> origin/main
 rich==13.9.4
-setuptools==75.8.0
+setuptools==84.1.0
 six==1.17.0
 tensorboard==2.18.0
 tensorboard-data-server==0.7.2
@@ -71,7 +75,7 @@ numpy==2.0.2
 opt_einsum==3.4.0
 optree==0.14.0
 packaging==24.2
-protobuf==5.29.3
+protobuf==5.29.6
 pydantic==2.10.6
 pydantic_core==2.27.2
 Pygments==2.20.0
@@ -81,7 +85,7 @@ requests==2.33.0
 rich==13.9.4
 scikit-learn==1.6.1
 scipy==1.13.1
-setuptools==75.8.0
+setuptools==84.1.0
 six==1.17.0
 sniffio==1.3.1
 starlette==0.38.6
@@ -156,7 +160,7 @@ pexpect==4.9.0
 pillow==13.0.0
 platformdirs==4.3.6
 prompt_toolkit==3.0.50
-protobuf==5.29.3
+protobuf==5.29.6
 psutil==7.0.0
 ptyprocess==0.7.0
 pure_eval==0.2.3
