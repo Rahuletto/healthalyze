@@ -43,6 +43,7 @@
     },
   },
   "overrides": {
+    "@clerk/clerk-react": "^5.61.6",
     "@clerk/shared": "^2.22.1",
     "brace-expansion": "^2.1.7",
     "cross-spawn": "^7.1.1",
