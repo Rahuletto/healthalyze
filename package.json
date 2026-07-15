@@ -52,6 +52,7 @@
     "source-map-js": "^1.2.2",
     "@clerk/shared": "^2.22.1",
     "flatted": "^3.4.2",
-    "brace-expansion": "^2.1.7"
+    "brace-expansion": "^2.1.7",
+    "@clerk/clerk-react": "^5.61.6"
   }
 }
