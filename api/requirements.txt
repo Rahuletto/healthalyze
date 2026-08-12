@@ -79,13 +79,8 @@ packaging==24.2
 protobuf==5.29.3
 pydantic==2.10.6
 pydantic_core==2.27.2
-<<<<<<< HEAD
-Pygments==2.19.1
-python-dotenv==1.2.2
-=======
 Pygments==2.20.0
 python-dotenv==1.0.1
->>>>>>> origin/main
 PyYAML==6.0.2
 requests==2.33.0
 rich==13.9.4
@@ -180,7 +175,7 @@ pydantic_core==2.27.2
 Pygments==2.20.0
 pyparsing==3.2.1
 python-dateutil==2.9.0.post0
-python-dotenv==1.2.2
+python-dotenv==1.0.1
 pytz==2025.1
 PyYAML==6.0.2
 pyzmq==26.2.1
