@@ -39,7 +39,7 @@ wheel==0.45.1
 wrapt==1.17.2
 absl-py==2.1.0
 annotated-types==0.7.0
-anyio==4.8.0
+anyio==4.14.2
 astunparse==1.6.3
 certifi==2026.10.18
 charset-normalizer==3.4.1
@@ -96,7 +96,7 @@ wheel==0.45.1
 wrapt==1.17.2
 absl-py==2.1.0
 annotated-types==0.7.0
-anyio==4.8.0
+anyio==4.14.2
 appnope==0.1.4
 asttokens==3.0.0
 astunparse==1.6.3
