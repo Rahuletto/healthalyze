@@ -23,6 +23,24 @@ bun --bun run dev
 
 This concurrently starts FastAPI and NextJS server together, tho you need to run the saved CNN model first.
 
+## Linting, formatting and type checking
+
+Install the linter/type-checker toolchain:
+
+```sh
+pip install -e '.[dev]'
+```
+
+Then use the Makefile targets (or the underlying commands):
+
+```sh
+make lint        # ruff check .
+make format      # ruff format .
+make typecheck   # ty check
+```
+
+These are local developer commands only; no CI workflow was changed.
+
 ## Screenshots
 ![image](/public/screenshots/home.png)
 ![image](/public/screenshots/risk.png)
