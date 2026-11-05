@@ -11,7 +11,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.11.3",
+    "@clerk/nextjs": "^6.39.3",
     "@hookform/resolvers": "^4.1.0",
     "@radix-ui/react-label": "^2.1.2",
     "@radix-ui/react-progress": "^1.1.2",
@@ -29,7 +29,7 @@
     "eslint-config-next": "13.4.4",
     "framer-motion": "^12.4.3",
     "lucide-react": "^0.475.0",
-    "next": "^14.2.13",
+    "next": "^15.5.29",
     "postcss": "^8.4.47",
     "react": "18.3.1",
     "react-dom": "18.3.1",
@@ -47,6 +47,10 @@
     "bun-types": "^1.2.2"
   },
   "overrides": {
+    "cross-spawn": "^7.1.1",
+    "yaml": "^2.8.3",
+    "source-map-js": "^1.2.2",
+    "@clerk/shared": "^2.22.1",
     "flatted": "^3.4.2"
   }
 }
