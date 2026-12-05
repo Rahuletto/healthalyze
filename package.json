@@ -47,6 +47,7 @@
     "bun-types": "^1.2.2"
   },
   "overrides": {
-    "cross-spawn": "^7.1.1"
+    "cross-spawn": "^7.1.1",
+    "yaml": "^2.8.3"
   }
 }
